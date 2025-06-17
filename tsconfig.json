@@ -1,0 +1,11 @@
+{
+	"compilerOptions": {
+		"strict": false,
+		"noImplicitAny": false,
+		"jsx": "preserve",
+		"skipLibCheck": true,
+		"typeRoots": ["./node_modules/@types", "./src/@types"],
+		"baseUrl": "."
+	},
+	"exclude": ["node_modules"]
+}

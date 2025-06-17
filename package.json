@@ -1,0 +1,14 @@
+{
+	"name": "course-platform",
+	"version": "1.0.0",
+	"author": "Luiz Felipe Moureau <luiz@moureau.dev>",
+	"license": "MIT",
+	"private": true,
+	"workspaces": ["packages/*", "apps/*"],
+	"devDependencies": {
+		"@biomejs/biome": "1.9.4"
+	},
+	"scripts": {
+		"fmt": "biome format --write ./{apps,packages}/**/src && biome format --write ./infrastructure/src"
+	}
+}
