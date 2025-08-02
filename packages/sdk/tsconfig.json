@@ -1,0 +1,15 @@
+{
+	"extends": "../../tsconfig.json",
+	"compilerOptions": {
+		"strict": false,
+		"noImplicitAny": false,
+		"jsx": "preserve",
+		"skipLibCheck": true,
+		"typeRoots": ["./node_modules/@types", "./src/@types"],
+		"downlevelIteration": true,
+		"target": "ES2020",
+		"moduleResolution": "nodenext",
+		"module": "NodeNext"
+	},
+	"exclude": ["node_modules"]
+}

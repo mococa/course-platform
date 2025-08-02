@@ -4,11 +4,18 @@
 	"author": "Luiz Felipe Moureau <luiz@moureau.dev>",
 	"license": "MIT",
 	"private": true,
-	"workspaces": ["packages/*", "apps/*"],
+	"workspaces": [
+		"infrastructure",
+		"packages/*",
+		"apps/*"
+	],
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4"
 	},
 	"scripts": {
-		"fmt": "biome format --write ./{apps,packages}/**/src && biome format --write ./infrastructure/src"
+		"fmt": "biome format --write ./{apps,packages}/**/src && biome format --write ./infrastructure/src",
+		"server": "npm run --workspace @course/server start",
+		"admin": "npm run --workspace @course/admin dev",
+		"frontend": "npm run --workspace @course/frontend dev"
 	}
 }

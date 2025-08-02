@@ -1,0 +1,9 @@
+{
+	"name": "@course/theme",
+	"version": "1.0.0",
+	"main": "./src/index.ts",
+	"license": "MIT",
+	"dependencies": {
+		"tailwindcss": "3.4.17"
+	}
+}

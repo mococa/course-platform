@@ -30,7 +30,17 @@
 	"linter": {
 		"enabled": true,
 		"rules": {
-			"recommended": true
+			"recommended": true,
+			"correctness": {
+				"useJsxKeyInIterable": "off"
+			},
+			"a11y": {
+				"useKeyWithClickEvents": "off",
+				"useValidAriaRole": "off"
+			},
+			"suspicious": {
+				"noArrayIndexKey": "off"
+			}
 		}
 	},
 	"javascript": {
